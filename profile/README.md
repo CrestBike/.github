@@ -1,33 +1,56 @@
 ﻿<div align="center">
 
-# Crest · 山径
+**English** &nbsp;|&nbsp; [简体中文](https://github.com/CrestBike/.github/blob/main/profile/README.zh-CN.md)
 
-**Local-First Indoor Cycling Cockpit & Hardware Companion Ecosystem**  
-本地优先的室内骑行仪表盘、原生蓝牙控阻与穿戴伴侣生态
+<br/>
+
+<picture>
+  <img alt="Crest Bike Banner" src="https://raw.githubusercontent.com/CrestBike/.github/main/assets/banner.svg" width="100%" />
+</picture>
+
+<br/><br/>
 
 ![Rust](https://img.shields.io/badge/Core-Rust-fc4c02?style=flat-square&logo=rust&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/Watch-SwiftUI%20%2F%20watchOS-111827?style=flat-square&logo=apple&logoColor=white)
-![BLE](https://img.shields.io/badge/Protocol-FTMS%20%7C%20FE--C%20%7C%20CPS%20%7C%20HRS-2a9a7f?style=flat-square)
+![BLE](https://img.shields.io/badge/BLE-FTMS%20%7C%20FE--C%20%7C%20Wahoo%20%7C%20CPS%20%7C%20HRS-2a9a7f?style=flat-square)
+![Local-First](https://img.shields.io/badge/Architecture-Local--First-3b82b8?style=flat-square)
 
 </div>
 
 ---
 
-## 简介 · About
+## About Crest
 
-**Crest（山径）** 致力于打造零延迟、本地优先、对真实骑行硬件深度友好的室内训练体验：
+**Crest** is a local-first indoor cycling cockpit and hardware companion ecosystem built for riders who care about accurate watts, zero-jitter telemetry, and real hardware compatibility.
 
-- **原生蓝牙控制**：支持 FTMS / FE-C / Wahoo / CPS / HRS / CSC 等主流骑行台与传感器，覆盖 ERG 控阻、真实路线坡度模拟与多源数据融合。
-- **纯领域核与多端协同**：底层算法与状态机纯本地运行，桌面主机通过局域网与手机、平板及 Apple Watch 实时联动。
-- **科学训练复盘**：支持结构化课表、7 区功率 / 5 区心率实时监测、NP / MMP / PMC / CP-W' 分析与 Garmin FIT 2.0 / GPX 导出。
+- **Native BLE Trainer & Sensor Control** — Direct support for FTMS, ANT+ FE-C over BLE, Wahoo, CPS, HRS, and CSC with deterministic control loops for ERG intervals and real-world route gradient simulation.
+- **Multi-Device LAN Cockpit** — Pair phones, tablets, and Apple Watch over your local Wi-Fi with zero cloud dependency.
+- **Sports-Science Analytics** — Built-in 7-zone power & 5-zone HR tracking, NP / MMP / PMC / CP-W' modeling, HRV/RMSSD, and standard Garmin FIT 2.0 / GPX exports.
 
 ---
 
-## 开源生态项目 · Projects
+## Preview
 
-| 项目 | 定位 | 技术栈 |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/CrestBike/.github/main/assets/cockpit-en.webp" alt="Crest Live Cockpit" width="100%" />
+      <br/><sub><b>Live Cycling Cockpit</b> · Real-time telemetry, ERG &amp; route elevation</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/CrestBike/.github/main/assets/analytics-en.webp" alt="Crest Ride Analytics" width="100%" />
+      <br/><sub><b>Training Analytics</b> · Power curve, zones, PMC &amp; ride review</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Open-Source Projects
+
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[crest-watch](https://github.com/CrestBike/crest-watch)** | Apple Watch 原生伴侣端：实时 7 区功率表盘、数码表冠 ±5W 控 ERG、HealthKit 光学心率直推桌面、手腕选课表与路线、iPhone 扫码一键配对 | SwiftUI · watchOS · HealthKit · WatchConnectivity |
+| **[crest-watch](https://github.com/CrestBike/crest-watch)** | Native Apple Watch companion for Crest — live 7-zone power dial, Digital Crown ±5 W ERG control with haptics, HealthKit optical HR push to desktop, wrist workout/route picker, and iPhone QR pairing. | SwiftUI · watchOS · HealthKit · WatchConnectivity |
 
 ---
 
