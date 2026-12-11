@@ -1,10 +1,8 @@
 ﻿<div align="center">
 
-<img src="https://raw.githubusercontent.com/CrestBike/.github/main/assets/icon-512.png" width="72" height="72" alt="Crest" />
+<img src="https://raw.githubusercontent.com/CrestBike/.github/main/assets/banner.svg" width="100%" alt="Crest" />
 
-# Crest
-
-Local-first indoor cycling cockpit, native BLE trainer control &amp; wearable companions.
+<br/><br/>
 
 **English** &nbsp;·&nbsp; [简体中文](https://github.com/CrestBike/.github/blob/main/profile/README.zh-CN.md)
 

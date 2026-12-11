@@ -1,10 +1,8 @@
 ﻿<div align="center">
 
-<img src="https://raw.githubusercontent.com/CrestBike/.github/main/assets/icon-512.png" width="72" height="72" alt="Crest · 山径" />
+<img src="https://raw.githubusercontent.com/CrestBike/.github/main/assets/banner.svg" width="100%" alt="Crest · 山径" />
 
-# Crest · 山径
-
-本地优先的室内骑行仪表盘、原生蓝牙控阻与穿戴伴侣生态。
+<br/><br/>
 
 [English](https://github.com/CrestBike) &nbsp;·&nbsp; **简体中文**
 

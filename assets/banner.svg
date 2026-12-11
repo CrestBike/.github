@@ -1,0 +1,78 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Crest">
+  <defs>
+    <!-- Official Crest icon gradients -->
+    <linearGradient id="icon-bg" x1="64" y1="32" x2="448" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e2432" />
+      <stop offset="100%" stop-color="#0d1118" />
+    </linearGradient>
+    <radialGradient id="icon-glow" cx="348" cy="158" r="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fc4c02" stop-opacity="0.30" />
+      <stop offset="55%" stop-color="#eab308" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0d1118" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="icon-stroke" x1="84" y1="354" x2="424" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="48%" stop-color="#eab308" />
+      <stop offset="82%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#fc4c02" />
+    </linearGradient>
+    <linearGradient id="icon-ridge-fill" x1="256" y1="158" x2="256" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fc4c02" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#eab308" stop-opacity="0.08" />
+      <stop offset="85%" stop-color="#22c55e" stop-opacity="0" />
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="icon-back-ridge" x1="256" y1="210" x2="256" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07" />
+      <stop offset="80%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <!-- Right minimal ridge stroke echoing the Crest icon gradient -->
+    <linearGradient id="curve-stroke" x1="760" y1="198" x2="1152" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="45%" stop-color="#eab308" />
+      <stop offset="80%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#fc4c02" />
+    </linearGradient>
+  </defs>
+
+  <!-- Swiss Warm Paper canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="18" fill="#f6f5f2" stroke="#e4e0d8" stroke-width="1"/>
+
+  <!-- Official Crest vector icon (72x72, exact favicon.svg geometry) -->
+  <g transform="translate(76, 90) scale(0.140625)">
+    <rect width="512" height="512" rx="116" fill="url(#icon-bg)" />
+    <rect width="512" height="512" rx="116" fill="url(#icon-glow)" />
+    <rect x="3" y="3" width="506" height="506" rx="113" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="6" />
+    <path d="M68 380 L178 272 C190 262 206 262 218 272 L252 302 L332 222 C344 210 362 210 374 222 L444 292 L444 420 L68 420 Z" fill="url(#icon-back-ridge)" />
+    <path d="M84 356 C134 344 168 320 208 290 C248 260 294 206 340 162 C348 154 358 156 366 165 L426 228 L426 416 L84 416 Z" fill="url(#icon-ridge-fill)" />
+    <path d="M84 356 C134 344 168 320 208 290 C248 260 294 206 340 162 C348 154 358 156 366 165 L426 228" fill="none" stroke="url(#icon-stroke)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="348" cy="158" r="56" fill="#fc4c02" fill-opacity="0.22" />
+    <circle cx="348" cy="158" r="29" fill="#fc4c02" stroke="#161b26" stroke-width="5" />
+    <circle cx="348" cy="158" r="11" fill="#ffffff" />
+  </g>
+
+  <!-- Crisp Typography -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <text x="172" y="124" fill="#111827" font-size="44" font-weight="750" letter-spacing="-1.2">Crest</text>
+    <text x="172" y="156" fill="#64748b" font-size="18" font-weight="450">Local-first indoor cycling cockpit &amp; wearable companions</text>
+  </g>
+
+  <!-- Restrained single-stroke elevation line echoing the Crest icon -->
+  <path d="M 760 198 C 820 198, 845 178, 890 162 C 930 148, 955 156, 995 112 C 1025 78, 1045 84, 1085 132 C 1110 160, 1130 156, 1152 146"
+        fill="none" stroke="url(#curve-stroke)" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1028" cy="86" r="11" fill="#fc4c02" fill-opacity="0.16"/>
+  <circle cx="1028" cy="86" r="5.5" fill="#fc4c02"/>
+  <circle cx="1028" cy="86" r="2" fill="#ffffff"/>
+
+  <!-- Subtle bottom 7-zone hairline -->
+  <g transform="translate(76, 224)">
+    <rect x="0"   y="0" width="28" height="3" rx="1.5" fill="#94a3b8"/>
+    <rect x="34"  y="0" width="28" height="3" rx="1.5" fill="#3b82b8"/>
+    <rect x="68"  y="0" width="28" height="3" rx="1.5" fill="#2a9a7f"/>
+    <rect x="102" y="0" width="28" height="3" rx="1.5" fill="#d99223"/>
+    <rect x="136" y="0" width="28" height="3" rx="1.5" fill="#ed6528"/>
+    <rect x="170" y="0" width="28" height="3" rx="1.5" fill="#d64545"/>
+    <rect x="204" y="0" width="28" height="3" rx="1.5" fill="#9c3437"/>
+  </g>
+</svg>
